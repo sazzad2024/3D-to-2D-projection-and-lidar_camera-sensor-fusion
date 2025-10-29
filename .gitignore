@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Data files (too large for GitHub)
+*.tfrecord
+*.pkl
+*.npy
+*.json
+*.jpg
+*.png
+
+# Results
+pointpillars_2d_projected.json
+yolo_2d_detections.json
+*.slurm
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
